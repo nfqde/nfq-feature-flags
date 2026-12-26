@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [16.4.4](https://github.com/nfqde/nfq-feature-flags/compare/v16.4.3...v16.4.4) (2026-12-26)
+
+
+### Bug Fixes
+
+* **generation:** add type generation comments/documentation. ([#52](https://github.com/nfqde/nfq-feature-flags/issues/52)) ([480220d](https://github.com/nfqde/nfq-feature-flags/commit/480220d4612efab1ca8405329b235e3802a700de))
+
 ### [16.4.3](https://github.com/nfqde/nfq-feature-flags/compare/v16.4.2...v16.4.3) (2026-12-26)
 
 
