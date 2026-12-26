@@ -85,9 +85,9 @@ module.exports.withFeatureFlags = (config, options) => api => {
 
     const plugin = [path.join(__dirname, '/plugin/jsx-feature-flags-plugin.js'), {
         deprecationFlags,
-        featureFlagImport: '@app/features',
+        featureFlagImport: options.featureFlagImport ?? '@app/features',
         flags,
-        jsxImport: options.jsxImport ?? '@nfq/feature-flags/jsx',
+        jsxImport: options.jsxImport ?? '@app/features/jsx',
         jsxWithFeature: options.jsxWithFeature ?? 'WithFeature',
         jsxWithoutFeature: options.jsxWithoutFeature ?? 'WithoutFeature'
     }];

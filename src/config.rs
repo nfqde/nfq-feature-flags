@@ -35,7 +35,7 @@ fn default_feature_flag_import() -> String {
 }
 
 fn default_jsx_import() -> String {
-    "@nfq/feature-flags/jsx".to_string()
+    "@app/features/jsx".to_string()
 }
 
 fn default_jsx_with_feature() -> String {
